@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ExCheckbox.MainPage">
+
+    <Grid Padding="20"
+          RowDefinitions="Auto, Auto, *, Auto"
+          RowSpacing="15">
+
+        
+        <Label Grid.Row="0"
+               Text="Minhas Tarefas"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center" />
+
+    
+        <Grid Grid.Row="1"
+              ColumnDefinitions="*, Auto"
+              ColumnSpacing="10">
+
+            <Entry x:Name="TarefaEntry"
+                   Placeholder="Digite uma tarefa"
+                   Grid.Column="0" />
+
+            <Button Text="Adicionar"
+                    Clicked="Adicionar_Clicked"
+                    Grid.Column="1" />
+
+        </Grid>
+
+       
+        <ScrollView Grid.Row="2">
+
+            <VerticalStackLayout x:Name="ListaTarefas"
+                                 Spacing="10">
+            </VerticalStackLayout>
+
+        </ScrollView>
+
+      
+        <Label Grid.Row="3"
+               x:Name="ContadorLabel"
+               Text="0 de 0 tarefas concluídas"
+               HorizontalOptions="Center"
+               FontSize="16" />
+
+    </Grid>
+
+</ContentPage>
